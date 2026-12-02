@@ -137,6 +137,18 @@ const GROUPS = [
         "name": "長野桃羽",
         "romaji": "naganomomoha",
         "image": "images/auto/ange_momoha_nagano.webp?v=a1a7ea62"
+      },
+      {
+        "id": "hikari_yoshida",
+        "name": "吉田光里",
+        "romaji": "yosidahikari",
+        "image": "images/auto/ange_hikari_yoshida.webp?v=4fa8ce3f"
+      },
+      {
+        "id": "aoi_sakamoto",
+        "name": "坂本葵花",
+        "romaji": "sakamotoaoi",
+        "image": "images/auto/ange_aoi_sakamoto.webp?v=42a2401c"
       }
     ]
   },
