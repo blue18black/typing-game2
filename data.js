@@ -230,67 +230,67 @@ const GROUPS = [
     "id": "tsubaki",
     "name": "つばきファクトリー",
     "color": "#787FDC",
-    "image": "images/auto/group_tsubaki.webp?v=dc7e8163",
+    "image": "images/auto/group_tsubaki.webp?v=b617f649",
     "members": [
       {
         "id": "ami_tanimoto",
         "name": "谷本安美",
         "romaji": "tanimotoami",
-        "image": "images/auto/tsubaki_ami_tanimoto.webp?v=823ea39b"
+        "image": "images/auto/tsubaki_ami_tanimoto.webp?v=d5580d1f"
       },
       {
         "id": "mizuho_ono",
         "name": "小野瑞歩",
         "romaji": "onomizuho",
-        "image": "images/auto/tsubaki_mizuho_ono.webp?v=e6af25e7"
+        "image": "images/auto/tsubaki_mizuho_ono.webp?v=e36d7836"
       },
       {
         "id": "saori_onoda",
         "name": "小野田紗栞",
         "romaji": "onodasaori",
-        "image": "images/auto/tsubaki_saori_onoda.webp?v=6713559b"
+        "image": "images/auto/tsubaki_saori_onoda.webp?v=846ade9a"
       },
       {
         "id": "yuumi_kasai",
         "name": "河西結心",
         "romaji": "kasaiyuumi",
-        "image": "images/auto/tsubaki_yuumi_kasai.webp?v=ae2cb8ac"
+        "image": "images/auto/tsubaki_yuumi_kasai.webp?v=15870e85"
       },
       {
         "id": "marine_fukuda",
         "name": "福田真琳",
         "romaji": "hukudamarinn",
-        "image": "images/auto/tsubaki_marine_fukuda.webp?v=803213e1"
+        "image": "images/auto/tsubaki_marine_fukuda.webp?v=09042b3b"
       },
       {
         "id": "runo_yofu",
         "name": "豫風瑠乃",
         "romaji": "yohuuruno",
-        "image": "images/auto/tsubaki_runo_yofu.webp?v=cd99c4ee"
+        "image": "images/auto/tsubaki_runo_yofu.webp?v=d9f303da"
       },
       {
         "id": "mihane_ishii",
         "name": "石井泉羽",
         "romaji": "isiimihane",
-        "image": "images/auto/tsubaki_mihane_ishii.webp?v=72995dce"
+        "image": "images/auto/tsubaki_mihane_ishii.webp?v=5d2eeaa7"
       },
       {
         "id": "yuu_murata",
         "name": "村田結生",
         "romaji": "muratayuu",
-        "image": "images/auto/tsubaki_yuu_murata.webp?v=b689cb17"
+        "image": "images/auto/tsubaki_yuu_murata.webp?v=c0946de7"
       },
       {
         "id": "fuka_doi",
         "name": "土居楓奏",
         "romaji": "doihuuka",
-        "image": "images/auto/tsubaki_fuka_doi.webp?v=29b54a86"
+        "image": "images/auto/tsubaki_fuka_doi.webp?v=53e69f81"
       },
       {
         "id": "itsuki_nishimura",
         "name": "西村乙輝",
         "romaji": "nisimuraituki",
-        "image": "images/auto/tsubaki_itsuki_nishimura.webp?v=cfe1dea1"
+        "image": "images/auto/tsubaki_itsuki_nishimura.webp?v=aa692805"
       }
     ]
   },
