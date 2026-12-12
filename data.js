@@ -8,73 +8,67 @@ const GROUPS = [
     "id": "morning",
     "name": "モーニング娘。'26",
     "color": "#E5457D",
-    "image": "images/auto/group_morning.webp?v=9b49c7da",
+    "image": "images/auto/group_morning.webp?v=8f0194f8",
     "members": [
       {
         "id": "miki_nonaka",
         "name": "野中美希",
         "romaji": "nonakamiki",
-        "image": "images/auto/morning_miki_nonaka.webp?v=a6d2773f"
-      },
-      {
-        "id": "sakura_oda",
-        "name": "小田さくら",
-        "romaji": "odasakura",
-        "image": "images/auto/morning_sakura_oda.webp?v=c5a9ebdd"
+        "image": "images/auto/morning_miki_nonaka.webp?v=8c16e497"
       },
       {
         "id": "homare_okamura",
         "name": "岡村ほまれ",
         "romaji": "okamurahomare",
-        "image": "images/auto/morning_homare_okamura.webp?v=e03bccdf"
+        "image": "images/auto/morning_homare_okamura.webp?v=56b303af"
       },
       {
         "id": "mei_yamazaki",
         "name": "山﨑愛生",
         "romaji": "yamazakimei",
-        "image": "images/auto/morning_mei_yamazaki.webp?v=7cc57237"
+        "image": "images/auto/morning_mei_yamazaki.webp?v=2b71b26f"
       },
       {
         "id": "rio_sakurai",
         "name": "櫻井梨央",
         "romaji": "sakurairio",
-        "image": "images/auto/morning_rio_sakurai.webp?v=e0ac9935"
+        "image": "images/auto/morning_rio_sakurai.webp?v=099ad09d"
       },
       {
         "id": "haruka_inoue",
         "name": "井上春華",
         "romaji": "inoueharuka",
-        "image": "images/auto/morning_haruka_inoue.webp?v=91cdfd01"
+        "image": "images/auto/morning_haruka_inoue.webp?v=1538c62b"
       },
       {
         "id": "ako_yumigeta",
         "name": "弓桁朱琴",
         "romaji": "yumigetaako",
-        "image": "images/auto/morning_ako_yumigeta.webp?v=8ed679d9"
+        "image": "images/auto/morning_ako_yumigeta.webp?v=03e9235b"
       },
       {
         "id": "meisa_sugihara",
         "name": "杉原明紗",
         "romaji": "sugiharameisa",
-        "image": "images/auto/morning_meisa_sugihara.webp?v=fe3b73bf"
+        "image": "images/auto/morning_meisa_sugihara.webp?v=1b4f1359"
       },
       {
         "id": "miyu_yasuda",
         "name": "安田美結",
         "romaji": "yasudamiyu",
-        "image": "images/auto/morning_miyu_yasuda.webp?v=40bd90ad"
+        "image": "images/auto/morning_miyu_yasuda.webp?v=2cd1eaa7"
       },
       {
         "id": "moa_suzuki",
         "name": "鈴木もあ",
         "romaji": "suzukimoa",
-        "image": "images/auto/morning_moa_suzuki.webp?v=fd69abfc"
+        "image": "images/auto/morning_moa_suzuki.webp?v=68ced285"
       },
       {
         "id": "hanano_ishikawa",
         "name": "石川華望",
         "romaji": "isikawahanano",
-        "image": "images/auto/morning_hanano_ishikawa.webp?v=0baa1173"
+        "image": "images/auto/morning_hanano_ishikawa.webp?v=42b6be3c"
       }
     ]
   },
